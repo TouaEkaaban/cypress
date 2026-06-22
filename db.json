@@ -1,0 +1,19 @@
+{
+  "customers": [
+    {
+      "id": "1", "Name": "George", "lastName": "Anthony", "FirstName": "Carl", "Phone": 650850039, "Address1": "Bastos",
+      "Address2": "Essos", "City": "Douala", "State": "Cameroun", "PostalCode": 237, "Country": "Cameroun", "CreditLimit": 200
+    },
+    {
+      "id": "2", "Name": "Will", "lastName": "Aime", "FirstName": "Andre", "Phone": 690450709, "Address1": "Limbe",
+      "Address2": "Odza", "City": "Yaounde", "State": "Cameroun", "PostalCode": 238, "Country": "Cameroun", "CreditLimit": 210
+    }
+  ]
+
+}
+
+
+
+
+
+

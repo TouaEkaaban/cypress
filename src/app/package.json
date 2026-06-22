@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "cypress": "^15.16.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "http-server": "^14.1.1"
+  }
+}

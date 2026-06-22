@@ -1,0 +1,36 @@
+services:
+  angular-app-v2:
+    build: .
+    container_name: angular-app-v2
+    ports:
+      - "4200:4200"
+    healthcheck:
+#      test: [ "CMD", "wget", "-qO-", "http://angular-app-v2:4200" ]
+      test: ["CMD-SHELL", "wget -q --spider http://angular-app-v2:4200"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  cypress-tests:
+    image: cypress/included:latest
+    container_name: cypress-tests
+    working_dir: /e2e
+    volumes:
+      - ./cypress/e2e:/e2e/cypress/e2e
+      - ./cypress.config.js:/e2e/cypress.config.js
+    depends_on:
+      angular-app-v2:
+        condition: service_healthy
+    command: ["cypress", "run", "--config", "baseUrl=http://angular-app-v2:4200"]
+
+
+
+
+
+
+
+
+
+
+
+
